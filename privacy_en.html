@@ -50,14 +50,14 @@
     <div class="brand-mark">S</div>
     <h1>Squeezly · Privacy Policy</h1>
   </div>
-  <p class="meta"><strong>Last updated:</strong> June 7, 2026</p>
+  <p class="meta"><strong>Last updated:</strong> December 18, 2026</p>
 
   <p>Squeezly ("we", "the app") is built to respect your privacy. This Privacy Policy explains how the Squeezly mobile application handles your data.</p>
 
-  <p><strong>Squeezly works 100% on your device.</strong> It contains no ads, no analytics, no tracking, and requires no account. Your files and personal content never leave your phone.</p>
+  <p><strong>Squeezly edits and compresses your files on your device.</strong> It contains no ads and requires no account. Your files and personal content are never sent to us. On Android, Google Play Billing sends technical billing diagnostics to Google (see section 2).</p>
 
   <h2>1. Data We Collect</h2>
-  <p><strong>We do not collect, transmit, or store any of your personal data on any server.</strong> Squeezly has no backend.</p>
+  <p><strong>We do not receive your files or personal content, and we do not run any server that stores your data.</strong> Squeezly has no backend of its own. The only data that leaves your device is described in section 2.</p>
 
   <h3>1.1 Files you compress</h3>
   <p>PDFs, images, videos, GIFs, ZIP archives, Office documents and other files you select are processed <strong>only on your device</strong>:</p>
@@ -76,7 +76,7 @@
   <h3>1.4 What we do NOT do</h3>
   <ul>
     <li>No ads, no ad SDK, and no ad-related tracking.</li>
-    <li>No analytics, crash-reporting, or tracking SDKs.</li>
+    <li>No analytics or crash-reporting service of our own, and no tracking SDKs. (On Android, Google Play Billing sends technical diagnostics to Google; see section 2.)</li>
     <li>No account, no login, no identifying information.</li>
     <li>No location, no contact upload, no file upload.</li>
   </ul>
@@ -90,7 +90,15 @@
       <td><a href="https://www.apple.com/legal/privacy/">Apple</a> · <a href="https://policies.google.com/privacy">Google</a></td>
     </tr>
   </table>
-  <p>Premium purchases are handled by Apple's or Google's in-app purchase systems. We never see your payment details. No other third-party SDKs are integrated.</p>
+  <p>Premium purchases are handled by Apple's or Google's in-app purchase systems. We never see your payment details. Besides these purchase systems, we have not integrated any other third-party SDK.</p>
+
+  <h3>2.1 Android: Google Play Billing diagnostics</h3>
+  <p>On Android, Squeezly uses Google's Play Billing Library for purchases, restoring purchases and checking store availability. This library starts together with the app, even if you never open the purchase screen. While it runs, it automatically sends technical billing diagnostics to Google over HTTPS. If your phone is offline, the diagnostics may be queued and sent later.</p>
+  <p>According to our inspection of the library, these diagnostics can include: billing operations and their results, response codes, and error messages; the app package name and the app and library versions; the Android version; a random session ID created by the library; event times; your device model, manufacturer and build; language and country settings; the carrier code of your SIM card; the time zone offset; and the type of network connection. The data goes to Google, not to us, and it does not include your files, photos or documents.</p>
+  <p>The purpose is Google Play Billing's own operation and diagnostics. We cannot turn this off, and we do not operate the server that receives it. How Google handles this data, including how long it keeps it, is described in <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+
+  <h3>2.2 iOS</h3>
+  <p>The Google Play Billing diagnostics above apply to Android only. The iOS app does not send them. Squeezly accesses selected media through Apple's Photos APIs for on-device editing and saving. We do not receive your media. Apple may download cloud-only originals or sync saved media according to your Photos and iCloud settings.</p>
 
   <h2>3. Data Retention</h2>
   <ul>
@@ -100,7 +108,7 @@
   </ul>
 
   <h2>4. Children's Privacy</h2>
-  <p>Squeezly is not directed at children under 13 and does not knowingly collect data from this age group. Squeezly does not collect personal data from anyone.</p>
+  <p>Squeezly is not directed at children under 13 and does not knowingly collect data from this age group. We do not run any server that collects personal data from users of any age. The only data sent off the device is the Android billing diagnostics described in section 2.</p>
 
   <h2>5. Your Rights</h2>
   <p>Under GDPR, KVKK (Turkey) and similar laws:</p>
@@ -110,7 +118,7 @@
   </ul>
 
   <h2>6. Security</h2>
-  <p>Because your files and personal content never leave your device, there is no server-side data that could be intercepted. Premium payments are encrypted by Apple/Google.</p>
+  <p>Because your files and personal content are never sent to us, we hold no server-side copy of them that could be intercepted. Premium payments are encrypted by Apple/Google, and the Android billing diagnostics are sent to Google over HTTPS.</p>
 
   <h2>7. Changes to This Policy</h2>
   <p>We may update this policy from time to time. Material changes will be communicated in-app.</p>
